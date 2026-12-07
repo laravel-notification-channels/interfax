@@ -5,7 +5,7 @@
 [![Build Status](https://img.shields.io/travis/laravel-notification-channels/interfax/main.svg?style=flat-square)](https://travis-ci.org/laravel-notification-channels/interfax)
 [![Total Downloads](https://img.shields.io/packagist/dt/laravel-notification-channels/interfax.svg?style=flat-square)](https://packagist.org/packages/laravel-notification-channels/interfax)
 
-This package makes it easy to send notifications using [InterFAX](https://interfax.net) with Laravel 11.x and 12.x.
+This package makes it easy to send notifications using [InterFAX](https://interfax.net) with Laravel 11.x-13.x.
 
 ## Contents
 

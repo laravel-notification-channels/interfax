@@ -2,6 +2,31 @@
 
 All notable changes to the `InterFAX notification channel` will be documented in this file.
 
+## 8.0.0 - 2026-06-19
+
+- Added support for Laravel 13
+- Dropped support for Laravel 11
+- Added PHP 8.5 to workflow matrices
+
+## 7.0.0 - 2025-03-20
+
+- Added support for Laravel 12
+- Dropped support for Laravel 10
+
+## 6.0.0 - 2024-12-16
+
+- The \__construct method override in `\NotificationChannels\Interfax\Exceptions\CouldNotSendNotification` was removed. The `CouldNotSendNotification::serviceRespondedWithAnError` static method should be used instead of instantiating the exception directly.
+
+## 5.0.0 - 2024-10-08
+
+- Bumped PHPStan to level 8
+- Added more typing to method signatures
+
+## 4.0.0 - 2024-04-02
+
+- Added support for PHP 8.3 and Laravel 11
+- Dropped support for PHP 8.0 and Laravel 9
+
 ## 3.0.0 - 2023-02-24
 
 - Add Laravel 10 support
